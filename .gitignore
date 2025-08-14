@@ -1,0 +1,38 @@
+# Build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.a
+*.lo
+*.la
+
+# Local binaries produced by current tasks
+main
+Router
+HttpRequest
+HttpResponse
+ServerSocket
+Socket
+ThreadPool
+
+# Build directories
+/build/
+/bin/
+/cmake-build-*/
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+*.swo
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
